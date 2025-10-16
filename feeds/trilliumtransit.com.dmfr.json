@@ -3018,6 +3018,20 @@
       ]
     },
     {
+      "id": "f-cuebus-va-us",
+      "spec": "gtfs",
+      "urls": {
+        "static_current": "https://data.trilliumtransit.com/gtfs/cuebus-va-us/cuebus-va-us.zip"
+      },
+      "operators": [
+        {
+          "onestop_id": "o-cuebus",
+          "name": "CUE Bus",
+          "website": "https://www.fairfaxva.gov/Services/CUE-Bus"
+        }
+      ]
+    },
+    {
       "id": "f-d-groometransportation~us",
       "spec": "gtfs",
       "urls": {
